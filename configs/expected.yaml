@@ -1,0 +1,8 @@
+serviceA:
+  port: 8080
+  replicas: 3
+  debug: false
+
+serviceB:
+  port: 9090
+  replicas: 2

@@ -1,0 +1,8 @@
+serviceA:
+  port: 9091
+  replicas: 1
+  debug: true
+
+serviceB:
+  port: 9090
+  replicas: 2
